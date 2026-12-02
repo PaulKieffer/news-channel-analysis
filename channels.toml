@@ -1,0 +1,59 @@
+# Channel list (9 channels, fixed 2026-11-25).
+#
+# Handles and channel IDs verified 2026-11-30 with `python -m collect check`
+# (correct channel, regular English-language news, not just clips or livestreams).
+# `fetch` only fetches channels that have a channel_id.
+
+[[channel]]
+name = "DW News"
+handle = "@dwnews"
+country = "Germany"
+channel_id = "UCknLrEdhRCp1aegoMqRaCZg"
+
+[[channel]]
+name = "BBC News"
+handle = "@BBCNews"
+country = "United Kingdom"
+channel_id = "UC16niRr50-MSBwiO3YDb3RA"
+
+[[channel]]
+name = "France 24 English"
+handle = "@france24_en"
+country = "France"
+channel_id = "UCQfwfsi5VrQ8yKZ-UWmAEFg"
+
+[[channel]]
+name = "CGTN"
+handle = "@cgtn"
+country = "China"
+channel_id = "UCgrNz-aDmcr2uuto8_DL2jg"
+
+[[channel]]
+name = "Al Jazeera English"
+handle = "@aljazeeraenglish"
+country = "Qatar"
+channel_id = "UCNye-wNBqNL5ZzHSJj3l8Bg"
+
+[[channel]]
+name = "TRT World"
+handle = "@trtworld"
+country = "Turkey"
+channel_id = "UC7fWeaHhqgM4Ry-RMpM2YYw"
+
+[[channel]]
+name = "NHK World"
+handle = "@NHKWORLDJAPAN"
+country = "Japan"
+channel_id = "UCSPEjw8F2nQDtmUKPFNF7_A"
+
+[[channel]]
+name = "WION"
+handle = "@WION"
+country = "India"
+channel_id = "UC_gUM8rL-Lrg6O3adPW9K1g"
+
+[[channel]]
+name = "CNN"
+handle = "@CNN"
+country = "United States"
+channel_id = "UCupvZG-5ko_eiXAupbDfxWw"

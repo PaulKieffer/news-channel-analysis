@@ -1,0 +1,14 @@
+# Credentials
+.env
+
+# Personal working notes (not part of the public repo)
+CLAUDE.md
+WORKLOG.md
+
+# Data (large, local only)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

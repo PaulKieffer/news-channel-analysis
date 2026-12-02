@@ -1,0 +1,12 @@
+# Data collection (collect/), Python >= 3.11
+google-api-python-client
+
+# For the analysis later:
+# pandas
+# duckdb
+# scikit-learn
+# sentence-transformers
+# bertopic
+# spacy
+# matplotlib
+# plotly
